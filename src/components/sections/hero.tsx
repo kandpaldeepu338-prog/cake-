@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { MessageCircle, ArrowRight } from 'lucide-react';
+import { MessageCircle, ArrowRight, Cake } from 'lucide-react';
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find(img => img.id === 'hero-cake');
@@ -49,15 +49,19 @@ export function Hero() {
 
         <div className="relative h-[500px] lg:h-[600px] w-full animate-in zoom-in fade-in duration-1000">
           <div className="absolute inset-0 bg-primary/20 rounded-[3rem] rotate-3 -z-10"></div>
-          <div className="relative h-full w-full rounded-[3rem] overflow-hidden shadow-2xl pastel-shadow border-8 border-white">
-            <Image
-              src={heroImage?.imageUrl || ''}
-              alt={heroImage?.description || ''}
-              fill
-              className="object-cover hover:scale-105 transition-transform duration-700"
-              priority
-              data-ai-hint="designer cake"
-            />
+          <div className="relative h-full w-full rounded-[3rem] overflow-hidden shadow-2xl pastel-shadow border-8 border-white bg-white/50 flex items-center justify-center">
+            {heroImage?.imageUrl ? (
+              <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover hover:scale-105 transition-transform duration-700"
+                priority
+                data-ai-hint={heroImage.imageHint}
+              />
+            ) : (
+              <Cake className="w-20 h-20 text-accent/20" />
+            )}
           </div>
           
           {/* Floating Element 1 */}

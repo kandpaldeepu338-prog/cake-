@@ -1,6 +1,9 @@
+"use client";
+
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Instagram } from 'lucide-react';
+import { Instagram, Camera } from 'lucide-react';
+import { cn } from '@/lib/utils';
 
 export function Gallery() {
   const galleryImages = PlaceHolderImages.filter(img => img.id.startsWith('gallery-'));
@@ -28,20 +31,26 @@ export function Gallery() {
             <div
               key={i}
               className={cn(
-                "relative aspect-square rounded-[2rem] overflow-hidden group cursor-pointer",
+                "relative aspect-square rounded-[2rem] overflow-hidden group cursor-pointer bg-white/50 flex items-center justify-center",
                 i === 0 ? "md:col-span-2 md:row-span-2" : ""
               )}
             >
-              <Image
-                src={img.imageUrl}
-                alt={img.description}
-                fill
-                className="object-cover transition-transform duration-700 group-hover:scale-110"
-                data-ai-hint={img.imageHint}
-              />
-              <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-                 <Instagram className="text-white w-10 h-10 transform scale-0 group-hover:scale-100 transition-transform duration-500" />
-              </div>
+              {img.imageUrl ? (
+                <>
+                  <Image
+                    src={img.imageUrl}
+                    alt={img.description}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                    data-ai-hint={img.imageHint}
+                  />
+                  <div className="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+                    <Instagram className="text-white w-10 h-10 transform scale-0 group-hover:scale-100 transition-transform duration-500" />
+                  </div>
+                </>
+              ) : (
+                <Camera className="w-8 h-8 text-accent/10" />
+              )}
             </div>
           ))}
         </div>
@@ -49,5 +58,3 @@ export function Gallery() {
     </section>
   );
 }
-
-import { cn } from '@/lib/utils';

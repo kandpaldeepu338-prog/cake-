@@ -1,6 +1,6 @@
 import Image from 'next/image';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { Heart, Sparkles, Star } from 'lucide-react';
+import { Heart, Sparkles, Star, User } from 'lucide-react';
 
 export function About() {
   const sonaliImage = PlaceHolderImages.find(img => img.id === 'sonali-portrait');
@@ -17,14 +17,18 @@ export function About() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
           <div className="relative group">
             <div className="absolute -inset-4 bg-primary/30 rounded-[2rem] -rotate-3 transition-transform group-hover:rotate-0 duration-500"></div>
-            <div className="relative h-[600px] rounded-[2rem] overflow-hidden shadow-xl">
-              <Image
-                src={sonaliImage?.imageUrl || ''}
-                alt={sonaliImage?.description || ''}
-                fill
-                className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
-                data-ai-hint="baker woman"
-              />
+            <div className="relative h-[600px] rounded-[2rem] overflow-hidden shadow-xl bg-white flex items-center justify-center">
+              {sonaliImage?.imageUrl ? (
+                <Image
+                  src={sonaliImage.imageUrl}
+                  alt={sonaliImage.description}
+                  fill
+                  className="object-cover grayscale hover:grayscale-0 transition-all duration-700"
+                  data-ai-hint={sonaliImage.imageHint}
+                />
+              ) : (
+                <User className="w-32 h-32 text-accent/10" />
+              )}
             </div>
           </div>
 

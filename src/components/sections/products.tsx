@@ -6,7 +6,7 @@ import { Tabs, TabsList, TabsTrigger, TabsContent } from '@/components/ui/tabs';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ShoppingBag } from 'lucide-react';
+import { ShoppingBag, Cake } from 'lucide-react';
 
 const categories = [
   { id: 'designer', name: 'Designer Cakes' },
@@ -63,15 +63,19 @@ export function Products() {
                     return (
                       <Card key={product.id} className="group border-none shadow-lg hover:shadow-2xl transition-all duration-500 rounded-[2rem] overflow-hidden bg-white">
                         <CardContent className="p-0">
-                          <div className="relative h-72 w-full overflow-hidden">
-                            <Image
-                              src={imgData?.imageUrl || ''}
-                              alt={product.name}
-                              fill
-                              className="object-cover group-hover:scale-110 transition-transform duration-700"
-                              data-ai-hint={imgData?.imageHint || 'cake'}
-                            />
-                            <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-accent font-bold text-sm">
+                          <div className="relative h-72 w-full overflow-hidden bg-primary/5 flex items-center justify-center">
+                            {imgData?.imageUrl ? (
+                              <Image
+                                src={imgData.imageUrl}
+                                alt={product.name}
+                                fill
+                                className="object-cover group-hover:scale-110 transition-transform duration-700"
+                                data-ai-hint={imgData.imageHint || 'cake'}
+                              />
+                            ) : (
+                              <Cake className="w-12 h-12 text-accent/10" />
+                            )}
+                            <div className="absolute top-4 right-4 bg-white/90 backdrop-blur-sm px-4 py-1.5 rounded-full text-accent font-bold text-sm z-10">
                               {product.price}
                             </div>
                           </div>
