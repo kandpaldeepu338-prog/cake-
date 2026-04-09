@@ -1,0 +1,82 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-cake",
+      "description": "Elegant Designer Cake",
+      "imageUrl": "https://picsum.photos/seed/bakery1/1200/800",
+      "imageHint": "designer cake"
+    },
+    {
+      "id": "designer-1",
+      "description": "Floral Wedding Cake",
+      "imageUrl": "https://picsum.photos/seed/bakery2/600/600",
+      "imageHint": "wedding cake"
+    },
+    {
+      "id": "flavor-1",
+      "description": "Rich Chocolate Ganache",
+      "imageUrl": "https://picsum.photos/seed/bakery3/600/600",
+      "imageHint": "chocolate cake"
+    },
+    {
+      "id": "tier-1",
+      "description": "Three Tier Celebration Cake",
+      "imageUrl": "https://picsum.photos/seed/bakery4/600/600",
+      "imageHint": "tier cake"
+    },
+    {
+      "id": "bento-1",
+      "description": "Mini Bento Lunchbox Cake",
+      "imageUrl": "https://picsum.photos/seed/bakery5/600/600",
+      "imageHint": "bento cake"
+    },
+    {
+      "id": "bouquet-1",
+      "description": "Edible Chocolate Bouquet",
+      "imageUrl": "https://picsum.photos/seed/bakery6/600/600",
+      "imageHint": "chocolate bouquet"
+    },
+    {
+      "id": "sonali-portrait",
+      "description": "Sonali at work",
+      "imageUrl": "https://picsum.photos/seed/baker/600/800",
+      "imageHint": "baker woman"
+    },
+    {
+      "id": "gallery-1",
+      "description": "Cake Gallery 1",
+      "imageUrl": "https://picsum.photos/seed/g1/600/600",
+      "imageHint": "pastry art"
+    },
+    {
+      "id": "gallery-2",
+      "description": "Cake Gallery 2",
+      "imageUrl": "https://picsum.photos/seed/g2/600/600",
+      "imageHint": "cake decoration"
+    },
+    {
+      "id": "gallery-3",
+      "description": "Cake Gallery 3",
+      "imageUrl": "https://picsum.photos/seed/g3/600/600",
+      "imageHint": "sweet treats"
+    },
+    {
+      "id": "gallery-4",
+      "description": "Cake Gallery 4",
+      "imageUrl": "https://picsum.photos/seed/g4/600/600",
+      "imageHint": "macarons"
+    },
+    {
+      "id": "gallery-5",
+      "description": "Cake Gallery 5",
+      "imageUrl": "https://picsum.photos/seed/g5/600/600",
+      "imageHint": "cupcakes"
+    },
+    {
+      "id": "gallery-6",
+      "description": "Cake Gallery 6",
+      "imageUrl": "https://picsum.photos/seed/g6/600/600",
+      "imageHint": "birthday cake"
+    }
+  ]
+}
