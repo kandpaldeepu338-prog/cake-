@@ -7,7 +7,6 @@ import { Testimonials } from '@/components/sections/testimonials';
 import { OrderCTA } from '@/components/sections/order-cta';
 import { Contact } from '@/components/sections/contact';
 import { WhatsAppFloat } from '@/components/ui/whatsapp-float';
-import { BakerTools } from '@/components/admin/baker-tools';
 import { Toaster } from '@/components/ui/toaster';
 
 export default function Home() {
@@ -20,7 +19,6 @@ export default function Home() {
       <Gallery />
       <Testimonials />
       <OrderCTA />
-      <BakerTools />
       <Contact />
       <WhatsAppFloat />
       <Toaster />
