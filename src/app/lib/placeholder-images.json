@@ -1,82 +1,83 @@
+
 {
   "placeholderImages": [
     {
       "id": "hero-cake",
-      "description": "Elegant Designer Cake",
-      "imageUrl": "https://picsum.photos/seed/bakery1/1200/800",
-      "imageHint": "designer cake"
+      "description": "Elegant Designer Celebration Cake",
+      "imageUrl": "https://picsum.photos/seed/cake-hero/1200/800",
+      "imageHint": "luxury cake"
     },
     {
       "id": "designer-1",
-      "description": "Floral Wedding Cake",
-      "imageUrl": "https://picsum.photos/seed/bakery2/600/600",
-      "imageHint": "wedding cake"
+      "description": "Floral Buttercream Designer Cake",
+      "imageUrl": "https://picsum.photos/seed/cake-designer/600/600",
+      "imageHint": "floral cake"
     },
     {
       "id": "flavor-1",
-      "description": "Rich Chocolate Ganache",
-      "imageUrl": "https://picsum.photos/seed/bakery3/600/600",
+      "description": "Rich Belgian Chocolate Cake",
+      "imageUrl": "https://picsum.photos/seed/cake-chocolate/600/600",
       "imageHint": "chocolate cake"
     },
     {
       "id": "tier-1",
-      "description": "Three Tier Celebration Cake",
-      "imageUrl": "https://picsum.photos/seed/bakery4/600/600",
-      "imageHint": "tier cake"
+      "description": "Grand Three-Tier Wedding Cake",
+      "imageUrl": "https://picsum.photos/seed/cake-tier/600/600",
+      "imageHint": "wedding cake"
     },
     {
       "id": "bento-1",
-      "description": "Mini Bento Lunchbox Cake",
-      "imageUrl": "https://picsum.photos/seed/bakery5/600/600",
+      "description": "Minimalist Bento Lunchbox Cake",
+      "imageUrl": "https://picsum.photos/seed/cake-bento/600/600",
       "imageHint": "bento cake"
     },
     {
       "id": "bouquet-1",
-      "description": "Edible Chocolate Bouquet",
-      "imageUrl": "https://picsum.photos/seed/bakery6/600/600",
-      "imageHint": "chocolate bouquet"
+      "description": "Artisanal Edible Cupcake Bouquet",
+      "imageUrl": "https://picsum.photos/seed/cake-bouquet/600/600",
+      "imageHint": "cake bouquet"
     },
     {
       "id": "sonali-portrait",
-      "description": "Sonali at work",
-      "imageUrl": "https://picsum.photos/seed/baker/600/800",
-      "imageHint": "baker woman"
+      "description": "Sonali, the head baker, decorating a cake",
+      "imageUrl": "https://picsum.photos/seed/baker-sonali/600/800",
+      "imageHint": "woman baker"
     },
     {
       "id": "gallery-1",
-      "description": "Cake Gallery 1",
-      "imageUrl": "https://picsum.photos/seed/g1/600/600",
-      "imageHint": "pastry art"
+      "description": "Pink Rosette Cake",
+      "imageUrl": "https://picsum.photos/seed/g-cake1/600/600",
+      "imageHint": "rosette cake"
     },
     {
       "id": "gallery-2",
-      "description": "Cake Gallery 2",
-      "imageUrl": "https://picsum.photos/seed/g2/600/600",
-      "imageHint": "cake decoration"
+      "description": "Vintage Piping Cake",
+      "imageUrl": "https://picsum.photos/seed/g-cake2/600/600",
+      "imageHint": "vintage cake"
     },
     {
       "id": "gallery-3",
-      "description": "Cake Gallery 3",
-      "imageUrl": "https://picsum.photos/seed/g3/600/600",
-      "imageHint": "sweet treats"
+      "description": "Gold Leaf Macaron Cake",
+      "imageUrl": "https://picsum.photos/seed/g-cake3/600/600",
+      "imageHint": "macaron cake"
     },
     {
       "id": "gallery-4",
-      "description": "Cake Gallery 4",
-      "imageUrl": "https://picsum.photos/seed/g4/600/600",
-      "imageHint": "macarons"
+      "description": "Rainbow Sprinkle Surprise",
+      "imageUrl": "https://picsum.photos/seed/g-cake4/600/600",
+      "imageHint": "sprinkle cake"
     },
     {
       "id": "gallery-5",
-      "description": "Cake Gallery 5",
-      "imageUrl": "https://picsum.photos/seed/g5/600/600",
-      "imageHint": "cupcakes"
+      "description": "Elegant White Pearls Cake",
+      "imageUrl": "https://picsum.photos/seed/g-cake5/600/600",
+      "imageHint": "pearl cake"
     },
     {
       "id": "gallery-6",
-      "description": "Cake Gallery 6",
-      "imageUrl": "https://picsum.photos/seed/g6/600/600",
-      "imageHint": "birthday cake"
+      "description": "Fresh Strawberry Shortcake",
+      "imageUrl": "https://picsum.photos/seed/g-cake6/600/600",
+      "imageHint": "strawberry cake"
     }
   ]
 }
